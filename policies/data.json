@@ -1,0 +1,5 @@
+{
+  "trusted_account_ids": [],
+  "max_role_unused_days": 90,
+  "exclude_service_linked_roles": true
+}
